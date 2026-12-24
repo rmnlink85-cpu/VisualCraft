@@ -1,0 +1,5 @@
+VisualCraft 0.1.0
+Local build: NOT RUN (Gradle is not installed in the authoring environment).
+Cloud build: configured via .github/workflows/build.yml.
+The GitHub Actions workflow will compile the mod and publish the JAR as an artifact.
+The JAR has NOT been produced or tested yet.

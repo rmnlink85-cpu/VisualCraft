@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "visualcraft",
+  "version": "${version}",
+  "name": "VisualCraft",
+  "description": "A client-side mod focused on smooth Minecraft interface animations.",
+  "authors": ["VisualCraft Team"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.visualcraft.VisualCraftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
